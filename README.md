@@ -14,7 +14,7 @@ This guide explains how to install, configure, and run your Java Point of Sale (
 
 * MySQL Connector/J – For connecting Java to MySQL.
 
-I also checked your uploaded `XAMPP (1).zip` file. It already contains the Java POS project, database SQL file, and MySQL Connector/J driver.
+It already contains the Java POS project, database SQL file, and MySQL Connector/J driver.
 
 ![CRUD Operation in PHP using MySQL](https://images.openai.com/static-rsc-4/mpRkQJy1jBKZD46DTiRo0MeA0Is1_G8PG2f_Dt9XtqOE5oYVrpDIvbqAIdIczFoljDdIW-_vxXPhhbwYD-cNOm9WBwxDpBZxorHrvCWM8HzFGYDzeHrD1zWJOdrH93pEZB2nyVRc2dUx47C8DqckJ0YzVGrMACKBQ_vrdbt0RCwezJRa0hAGHVDYpd0iXTf1?purpose=fullsize)
 
