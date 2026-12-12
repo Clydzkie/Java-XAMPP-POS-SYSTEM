@@ -1,5 +1,7 @@
 Open XAMPP.zip File Download as a View Raw to Fully Open file
+
 Download mysql-connector-j-26.10.0 to funtion
+
 Step-by-Step Installation of Java POS System Using XAMPP and Apache NetBeans
 
 This guide explains how to install, configure, and run your Java Point of Sale (POS) System using:
